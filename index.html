@@ -1,0 +1,2593 @@
+<!doctype html>
+<html lang="en-GB">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>FetchField.com | Pet Raincoats, Dog Bowls & Toys Manufacturer</title>
+    <meta
+      name="description"
+      content="FetchField.com manufactures pet raincoats, dog bowls, dog toys and outdoor dog essentials for European and North American pet brands, retailers and distributors."
+    />
+    <link rel="canonical" href="https://FetchField.com/" />
+    <meta property="og:title" content="FetchField.com | Pet Raincoats, Dog Bowls & Toys Manufacturer" />
+    <meta property="og:description" content="OEM/ODM pet raincoats, dog bowls, dog toys and outdoor dog essentials for European and North American buyers." />
+    <meta property="og:url" content="https://FetchField.com/" />
+    <meta property="og:type" content="website" />
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%23005b61'/%3E%3Cpath d='M11 38c6-1 10-4 14-11 2-4 6-6 11-6h8c5 0 9 3 12 8l5 1c2 1 3 2 3 4 0 2-1 3-3 3h-5c-3 6-8 9-17 9H29c-6 0-10 1-15 6l-4-4 5-7-4-3Z' fill='white'/%3E%3C/svg%3E" />
+    <style>
+      :root {
+        --ink: #092f32;
+        --ink-soft: #33585b;
+        --mist: #f4fbfc;
+        --ice: #e6f6f8;
+        --water: #b9e8ee;
+        --teal: #005b61;
+        --teal-deep: #003f43;
+        --green: #517a4b;
+        --amber: #f1b45b;
+        --coral: #e56f4f;
+        --sky: #6eb8c7;
+        --aqua: #d7fbff;
+        --dark-glass: rgba(5, 42, 45, 0.42);
+        --white: #ffffff;
+        --line: rgba(9, 47, 50, 0.15);
+        --glass: rgba(255, 255, 255, 0.28);
+        --glass-strong: rgba(255, 255, 255, 0.42);
+        --shadow: 0 26px 90px rgba(6, 44, 48, 0.24);
+        --radius: 8px;
+        --mx: 50%;
+        --my: 30%;
+        --progress: 0%;
+        --nav-scale: 1;
+        color-scheme: light;
+        font-family:
+          Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont,
+          "Segoe UI", sans-serif;
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      html {
+        scroll-behavior: smooth;
+      }
+
+      body {
+        margin: 0;
+        background:
+          linear-gradient(180deg, rgba(3, 42, 45, 0) 0 54rem, rgba(0, 91, 97, 0.1) 54rem 95rem, rgba(5, 55, 58, 0.92) 95rem 132rem, rgba(223, 246, 248, 0.94) 132rem),
+          linear-gradient(135deg, #e8fbfd 0%, #d4f1f4 34%, #eefbfb 62%, #dff4ef 100%);
+        color: var(--ink);
+        overflow-x: hidden;
+      }
+
+      body::before {
+        content: "";
+        position: fixed;
+        inset: 0;
+        pointer-events: none;
+        z-index: -1;
+        opacity: 0.56;
+        background-image:
+          linear-gradient(rgba(0, 91, 97, 0.07) 1px, transparent 1px),
+          linear-gradient(90deg, rgba(0, 91, 97, 0.06) 1px, transparent 1px),
+          linear-gradient(135deg, transparent 0 46%, rgba(255, 255, 255, 0.28) 48% 52%, transparent 54%);
+        background-size: 44px 44px, 44px 44px, 180px 180px;
+        mask-image: linear-gradient(to bottom, transparent, black 20%, black 76%, transparent);
+      }
+
+      body::after {
+        content: "";
+        position: fixed;
+        inset: 0;
+        pointer-events: none;
+        z-index: -2;
+        opacity: 0.76;
+        background:
+          linear-gradient(120deg, transparent 0 12%, rgba(255, 255, 255, 0.32) 14%, transparent 24%),
+          radial-gradient(ellipse at 18% 32%, rgba(241, 180, 91, 0.22), transparent 26rem),
+          radial-gradient(ellipse at 82% 58%, rgba(110, 184, 199, 0.24), transparent 28rem),
+          radial-gradient(ellipse at 48% 86%, rgba(0, 91, 97, 0.18), transparent 34rem);
+        transform: translate3d(calc(var(--mx-num, 0) * 1px), calc(var(--my-num, 0) * 1px), 0);
+      }
+
+      img,
+      svg {
+        display: block;
+      }
+
+      a {
+        color: inherit;
+        text-decoration: none;
+      }
+
+      button,
+      input {
+        font: inherit;
+      }
+
+      .site-shell {
+        min-height: 100vh;
+      }
+
+      .scroll-progress {
+        position: fixed;
+        top: 0;
+        left: 0;
+        z-index: 60;
+        width: var(--progress);
+        height: 4px;
+        background: linear-gradient(90deg, var(--amber), var(--water), var(--teal));
+        box-shadow: 0 0 24px rgba(185, 232, 238, 0.72);
+        transform-origin: left;
+      }
+
+      .ambient-glow {
+        position: fixed;
+        left: var(--mx);
+        top: var(--my);
+        z-index: -1;
+        width: 48rem;
+        height: 30rem;
+        pointer-events: none;
+        border-radius: 42% 58% 56% 44% / 44% 44% 56% 56%;
+        background:
+          linear-gradient(115deg, rgba(255, 255, 255, 0.28), transparent 36%),
+          radial-gradient(ellipse, rgba(185, 232, 238, 0.34), transparent 67%);
+        transform: translate(-50%, -50%);
+        filter: blur(12px) saturate(130%);
+        opacity: 0.66;
+        animation: glassDrift 11s ease-in-out infinite;
+      }
+
+      .nav-wrap {
+        position: fixed;
+        top: calc(20px - min(var(--scroll-y, 0) * 0.02px, 8px));
+        left: 0;
+        right: 0;
+        z-index: 20;
+        padding: 0 clamp(16px, 4vw, 52px);
+        pointer-events: none;
+      }
+
+      .nav {
+        max-width: 1240px;
+        margin: 0 auto;
+        display: grid;
+        grid-template-columns: auto 1fr auto;
+        gap: 16px;
+        align-items: center;
+        pointer-events: auto;
+        transform: scale(var(--nav-scale));
+        transform-origin: top center;
+        transition: transform 220ms ease;
+      }
+
+      .brand,
+      .nav-links,
+      .nav-actions,
+      .glass {
+        position: relative;
+        overflow: hidden;
+        background:
+          linear-gradient(135deg, rgba(255, 255, 255, 0.52), rgba(255, 255, 255, 0.18) 46%, rgba(255, 255, 255, 0.36)),
+          rgba(216, 250, 255, 0.18);
+        border: 1px solid rgba(255, 255, 255, 0.82);
+        box-shadow:
+          inset 0 1px 0 rgba(255, 255, 255, 0.92),
+          inset 0 -18px 48px rgba(255, 255, 255, 0.16),
+          inset 0 0 0 1px rgba(255, 255, 255, 0.28),
+          0 18px 54px rgba(0, 63, 67, 0.22);
+        backdrop-filter: blur(32px) saturate(190%) contrast(1.04);
+        -webkit-backdrop-filter: blur(32px) saturate(190%) contrast(1.04);
+      }
+
+      .brand::after,
+      .nav-links::after,
+      .nav-actions::after,
+      .glass::after {
+        content: "";
+        position: absolute;
+        inset: 0;
+        pointer-events: none;
+        background:
+          radial-gradient(circle at var(--mx) var(--my), rgba(255, 255, 255, 0.95), transparent 18%),
+          linear-gradient(115deg, rgba(255, 255, 255, 0.72), transparent 24%, rgba(255, 255, 255, 0.14) 54%, rgba(255, 255, 255, 0.56));
+        opacity: 0.82;
+        mix-blend-mode: screen;
+      }
+
+      .brand::before,
+      .nav-links::before,
+      .nav-actions::before,
+      .glass::before {
+        content: "";
+        position: absolute;
+        inset: 0;
+        pointer-events: none;
+        background: linear-gradient(100deg, transparent 0 32%, rgba(255, 255, 255, 0.72) 42%, transparent 54%);
+        transform: translateX(-150%);
+        animation: glassSweep 8.5s ease-in-out infinite;
+      }
+
+      .brand {
+        min-height: 72px;
+        padding: 13px 22px;
+        display: flex;
+        align-items: center;
+        gap: 12px;
+        border-radius: var(--radius);
+      }
+
+      .brand-mark {
+        width: 44px;
+        height: 32px;
+        color: var(--teal);
+      }
+
+      .brand span {
+        position: relative;
+        z-index: 1;
+        font-weight: 900;
+        letter-spacing: 0.08em;
+        font-size: 1.05rem;
+      }
+
+      .nav-links {
+        min-height: 72px;
+        border-radius: var(--radius);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: clamp(18px, 4.3vw, 58px);
+        padding: 0 24px;
+      }
+
+      .nav-links a {
+        position: relative;
+        z-index: 1;
+        color: #0c363a;
+        font-size: 0.92rem;
+        font-weight: 650;
+      }
+
+      .nav-links a::after {
+        content: "";
+        position: absolute;
+        left: 0;
+        right: 0;
+        bottom: -9px;
+        height: 2px;
+        transform: scaleX(0);
+        transform-origin: left;
+        background: var(--teal);
+        transition: transform 180ms ease;
+      }
+
+      .nav-links a:hover::after,
+      .nav-links a:focus-visible::after {
+        transform: scaleX(1);
+      }
+
+      .nav-actions {
+        min-height: 72px;
+        border-radius: var(--radius);
+        display: flex;
+        align-items: center;
+        gap: 14px;
+        padding: 0 18px;
+      }
+
+      .icon-btn {
+        position: relative;
+        z-index: 1;
+        width: 38px;
+        height: 38px;
+        border: 0;
+        border-radius: 999px;
+        display: grid;
+        place-items: center;
+        color: var(--ink);
+        background: transparent;
+        cursor: pointer;
+      }
+
+      .icon-btn:hover {
+        background: rgba(255, 255, 255, 0.45);
+      }
+
+      .hero {
+        position: relative;
+        min-height: 100svh;
+        display: grid;
+        align-items: end;
+        padding: 128px clamp(18px, 5vw, 72px) 54px;
+        isolation: isolate;
+        overflow: hidden;
+      }
+
+      .hero::before {
+        content: "";
+        position: absolute;
+        inset: 0;
+        z-index: -3;
+        background-image:
+          linear-gradient(90deg, rgba(4, 30, 32, 0.82) 0%, rgba(4, 30, 32, 0.38) 38%, rgba(4, 30, 32, 0.08) 70%),
+          linear-gradient(180deg, rgba(5, 45, 49, 0.1), rgba(4, 25, 27, 0.42)),
+          url("./assets/fetchfield-hero.jpg");
+        background-size: cover;
+        background-position: center;
+        transform: translateY(calc(var(--scroll-y, 0) * 0.08px)) scale(1.04);
+      }
+
+      .hero::after {
+        content: "";
+        position: absolute;
+        inset: auto 0 0;
+        height: 22vh;
+        z-index: -2;
+        background: linear-gradient(180deg, transparent, var(--mist));
+      }
+
+      .weather-layer {
+        position: absolute;
+        inset: 0;
+        z-index: -1;
+        pointer-events: none;
+        overflow: hidden;
+      }
+
+      .rain-streak {
+        position: absolute;
+        top: -18vh;
+        width: 1px;
+        height: clamp(68px, 10vw, 128px);
+        border-radius: 999px;
+        background: linear-gradient(180deg, transparent, rgba(255, 255, 255, 0.72), transparent);
+        opacity: 0.58;
+        transform: rotate(13deg);
+        animation: rainFall var(--rain-speed, 5.8s) linear infinite;
+        animation-delay: var(--rain-delay, 0s);
+      }
+
+      .rain-streak:nth-child(1) { left: 8%; --rain-speed: 5.1s; --rain-delay: -1.2s; }
+      .rain-streak:nth-child(2) { left: 18%; --rain-speed: 6.4s; --rain-delay: -3.8s; }
+      .rain-streak:nth-child(3) { left: 29%; --rain-speed: 5.7s; --rain-delay: -2.2s; }
+      .rain-streak:nth-child(4) { left: 44%; --rain-speed: 6.9s; --rain-delay: -4.4s; }
+      .rain-streak:nth-child(5) { left: 58%; --rain-speed: 5.5s; --rain-delay: -0.6s; }
+      .rain-streak:nth-child(6) { left: 73%; --rain-speed: 7.2s; --rain-delay: -5.2s; }
+      .rain-streak:nth-child(7) { left: 86%; --rain-speed: 6.1s; --rain-delay: -2.9s; }
+      .rain-streak:nth-child(8) { left: 96%; --rain-speed: 5.2s; --rain-delay: -4.8s; }
+
+      .hero-inner {
+        width: min(1240px, 100%);
+        margin: 0 auto;
+        display: grid;
+        grid-template-columns: minmax(0, 0.82fr) minmax(260px, 0.44fr);
+        gap: clamp(28px, 7vw, 96px);
+        align-items: end;
+      }
+
+      .hero-copy {
+        padding-bottom: clamp(38px, 8vh, 92px);
+        color: var(--white);
+      }
+
+      h1 {
+        max-width: 760px;
+        margin: 0;
+        font-size: clamp(4.2rem, 9vw, 8.9rem);
+        line-height: 0.88;
+        letter-spacing: 0;
+        font-weight: 920;
+        text-wrap: balance;
+        text-shadow: 0 18px 48px rgba(0, 0, 0, 0.24);
+      }
+
+      .tagline {
+        max-width: 620px;
+        margin: 20px 0 0;
+        font-size: clamp(1.6rem, 3.1vw, 3.05rem);
+        line-height: 1.02;
+        font-weight: 780;
+        letter-spacing: 0;
+      }
+
+      .hero-subcopy {
+        max-width: 420px;
+        margin: 22px 0 0;
+        color: rgba(255, 255, 255, 0.92);
+        font-size: clamp(1rem, 1.4vw, 1.3rem);
+        line-height: 1.45;
+      }
+
+      .hero-actions {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 16px;
+        margin-top: 34px;
+      }
+
+      .button {
+        min-height: 54px;
+        padding: 0 24px;
+        border-radius: var(--radius);
+        border: 1px solid rgba(255, 255, 255, 0.58);
+        display: inline-flex;
+        align-items: center;
+        gap: 12px;
+        color: var(--white);
+        background: rgba(0, 91, 97, 0.82);
+        box-shadow: 0 14px 38px rgba(0, 30, 34, 0.24);
+        font-size: 0.96rem;
+        font-weight: 760;
+        cursor: pointer;
+        transition:
+          transform 180ms ease,
+          background 180ms ease,
+          box-shadow 180ms ease;
+      }
+
+      .button:hover,
+      .button:focus-visible {
+        transform: translateY(-2px);
+        background: rgba(0, 107, 113, 0.94);
+        box-shadow: 0 18px 44px rgba(0, 30, 34, 0.32);
+      }
+
+      .button.secondary {
+        color: var(--white);
+        background: rgba(255, 255, 255, 0.16);
+        backdrop-filter: blur(16px);
+        -webkit-backdrop-filter: blur(16px);
+      }
+
+      .field-note {
+        align-self: end;
+        margin-bottom: clamp(26px, 8vh, 92px);
+        padding: 22px;
+        border-radius: var(--radius);
+        color: var(--white);
+      }
+
+      .field-note h2 {
+        position: relative;
+        z-index: 1;
+        margin: 0;
+        font-size: 1.1rem;
+        line-height: 1.2;
+      }
+
+      .field-note p {
+        position: relative;
+        z-index: 1;
+        margin: 10px 0 0;
+        color: rgba(255, 255, 255, 0.86);
+        line-height: 1.55;
+        font-size: 0.95rem;
+      }
+
+      .scroll-cue {
+        position: absolute;
+        left: 50%;
+        bottom: 34px;
+        transform: translateX(-50%);
+        width: 42px;
+        height: 60px;
+        border: 1px solid rgba(255, 255, 255, 0.75);
+        border-radius: 999px;
+        display: grid;
+        place-items: center;
+        color: white;
+        background: rgba(255, 255, 255, 0.08);
+        backdrop-filter: blur(12px);
+      }
+
+      .scroll-cue svg {
+        animation: drop 1.8s ease-in-out infinite;
+      }
+
+      .trail-line {
+        position: absolute;
+        right: 0;
+        bottom: 8px;
+        width: min(440px, 45vw);
+        height: 160px;
+        opacity: 0.75;
+      }
+
+      .trail-line path {
+        fill: none;
+        stroke: rgba(255, 255, 255, 0.78);
+        stroke-width: 3;
+        stroke-dasharray: 10 12;
+        animation: trailMove 8s linear infinite;
+      }
+
+      .trail-line circle {
+        fill: rgba(255, 255, 255, 0.88);
+      }
+
+      .section {
+        position: relative;
+        padding: clamp(72px, 10vw, 128px) clamp(18px, 5vw, 72px);
+      }
+
+      #shop,
+      #capabilities,
+      #process,
+      #about,
+      #field-kits,
+      #contact {
+        overflow: hidden;
+      }
+
+      #shop {
+        background:
+          linear-gradient(180deg, rgba(208, 240, 244, 0.92), rgba(238, 251, 250, 0.76) 48%, rgba(0, 91, 97, 0.09)),
+          linear-gradient(120deg, transparent 0 54%, rgba(255, 255, 255, 0.38) 58%, transparent 72%);
+      }
+
+      #shop::before,
+      #process::before,
+      #field-kits::before {
+        content: "";
+        position: absolute;
+        inset: 7% -8% auto;
+        height: 46%;
+        pointer-events: none;
+        background:
+          linear-gradient(100deg, transparent, rgba(255, 255, 255, 0.34), transparent),
+          repeating-linear-gradient(90deg, rgba(0, 91, 97, 0.07) 0 1px, transparent 1px 84px);
+        transform: skewY(-7deg);
+      }
+
+      #capabilities {
+        color: white;
+        background:
+          linear-gradient(145deg, rgba(0, 50, 54, 0.94), rgba(0, 91, 97, 0.88) 48%, rgba(83, 128, 93, 0.86)),
+          url("./assets/fetchfield-hero.jpg");
+        background-size: auto, cover;
+        background-position: center;
+      }
+
+      #capabilities::before {
+        content: "";
+        position: absolute;
+        inset: 0;
+        pointer-events: none;
+        background:
+          linear-gradient(90deg, rgba(1, 31, 34, 0.44), transparent 52%),
+          repeating-linear-gradient(120deg, rgba(255, 255, 255, 0.05) 0 1px, transparent 1px 34px);
+      }
+
+      #capabilities .section-title,
+      #capabilities .section-text {
+        color: white;
+      }
+
+      #capabilities .section-text {
+        color: rgba(255, 255, 255, 0.78);
+      }
+
+      #process {
+        background:
+          linear-gradient(180deg, rgba(216, 244, 246, 0.8), rgba(238, 251, 250, 0.64)),
+          radial-gradient(ellipse at 72% 22%, rgba(241, 180, 91, 0.22), transparent 22rem);
+      }
+
+      #about {
+        color: white;
+        background:
+          linear-gradient(120deg, rgba(4, 36, 39, 0.96), rgba(0, 91, 97, 0.82) 50%, rgba(5, 55, 58, 0.96)),
+          url("./assets/fetchfield-hero.jpg");
+        background-size: auto, cover;
+        background-position: center;
+      }
+
+      #about::before {
+        content: "";
+        position: absolute;
+        inset: 0;
+        pointer-events: none;
+        background:
+          linear-gradient(90deg, rgba(0, 24, 27, 0.72), rgba(0, 46, 50, 0.34), rgba(0, 24, 27, 0.62)),
+          radial-gradient(ellipse at 76% 50%, rgba(185, 232, 238, 0.24), transparent 26rem);
+      }
+
+      #about .section-title,
+      #about .section-text {
+        color: white;
+      }
+
+      #about .section-text {
+        color: rgba(255, 255, 255, 0.78);
+      }
+
+      #field-kits {
+        background:
+          linear-gradient(180deg, rgba(203, 235, 239, 0.92), rgba(231, 249, 248, 0.78)),
+          repeating-linear-gradient(135deg, rgba(0, 91, 97, 0.06) 0 1px, transparent 1px 42px);
+      }
+
+      #contact {
+        background:
+          linear-gradient(145deg, rgba(0, 91, 97, 0.2), rgba(235, 250, 249, 0.74)),
+          radial-gradient(ellipse at 24% 40%, rgba(241, 180, 91, 0.22), transparent 18rem);
+      }
+
+      .section-inner {
+        position: relative;
+        z-index: 1;
+        width: min(1240px, 100%);
+        margin: 0 auto;
+      }
+
+      .section-head {
+        display: flex;
+        align-items: end;
+        justify-content: space-between;
+        gap: 24px;
+        margin-bottom: 34px;
+      }
+
+      .section-title {
+        margin: 0;
+        max-width: 670px;
+        font-size: clamp(2.25rem, 5vw, 4.8rem);
+        line-height: 0.98;
+        letter-spacing: 0;
+        font-weight: 880;
+      }
+
+      .section-text {
+        max-width: 530px;
+        margin: 14px 0 0;
+        color: var(--ink-soft);
+        font-size: 1.03rem;
+        line-height: 1.65;
+      }
+
+      .status-chip {
+        display: inline-flex;
+        align-items: center;
+        gap: 10px;
+        padding: 10px 14px;
+        border-radius: 999px;
+        border: 1px solid rgba(0, 91, 97, 0.2);
+        color: var(--teal);
+        background: rgba(255, 255, 255, 0.66);
+        font-size: 0.88rem;
+        font-weight: 760;
+        white-space: nowrap;
+      }
+
+      .status-chip::before {
+        content: "";
+        width: 8px;
+        height: 8px;
+        border-radius: 50%;
+        background: var(--amber);
+        box-shadow: 0 0 0 6px rgba(241, 180, 91, 0.15);
+      }
+
+      .products-grid {
+        display: grid;
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+        gap: 20px;
+      }
+
+      .product-river {
+        position: relative;
+        margin: clamp(26px, 5vw, 54px) auto 0;
+        padding: 18px 0;
+        overflow: hidden;
+        border-top: 1px solid rgba(255, 255, 255, 0.48);
+        border-bottom: 1px solid rgba(0, 91, 97, 0.12);
+      }
+
+      .product-river::before,
+      .product-river::after {
+        content: "";
+        position: absolute;
+        top: 0;
+        bottom: 0;
+        z-index: 2;
+        width: 15%;
+        pointer-events: none;
+      }
+
+      .product-river::before {
+        left: 0;
+        background: linear-gradient(90deg, rgba(221, 246, 248, 0.98), transparent);
+      }
+
+      .product-river::after {
+        right: 0;
+        background: linear-gradient(270deg, rgba(221, 246, 248, 0.98), transparent);
+      }
+
+      .river-track {
+        display: flex;
+        width: max-content;
+        gap: 16px;
+        animation: riverFlow 34s linear infinite;
+      }
+
+      .river-pill {
+        position: relative;
+        min-width: 230px;
+        padding: 14px 18px 14px 58px;
+        border-radius: 999px;
+        color: var(--ink);
+        background:
+          linear-gradient(135deg, rgba(255, 255, 255, 0.72), rgba(255, 255, 255, 0.22)),
+          rgba(255, 255, 255, 0.18);
+        border: 1px solid rgba(255, 255, 255, 0.82);
+        box-shadow:
+          inset 0 1px 0 rgba(255, 255, 255, 0.9),
+          0 18px 45px rgba(0, 63, 67, 0.12);
+        backdrop-filter: blur(24px) saturate(170%);
+        -webkit-backdrop-filter: blur(24px) saturate(170%);
+      }
+
+      .river-pill i {
+        position: absolute;
+        left: 14px;
+        top: 50%;
+        width: 32px;
+        height: 32px;
+        border-radius: 50%;
+        background: var(--pill-color);
+        transform: translateY(-50%);
+        box-shadow:
+          inset 0 1px 10px rgba(255, 255, 255, 0.62),
+          0 8px 20px rgba(0, 63, 67, 0.18);
+      }
+
+      .river-pill strong {
+        display: block;
+        font-size: 0.9rem;
+      }
+
+      .river-pill span {
+        display: block;
+        margin-top: 3px;
+        color: var(--ink-soft);
+        font-size: 0.74rem;
+        font-weight: 760;
+        letter-spacing: 0.05em;
+        text-transform: uppercase;
+      }
+
+      .product-card {
+        --card-accent: var(--teal);
+        min-height: 500px;
+        display: grid;
+        grid-template-rows: auto 1fr auto;
+        padding: 18px;
+        border-radius: var(--radius);
+        color: var(--ink);
+        transition:
+          transform 220ms ease,
+          box-shadow 220ms ease,
+          border-color 220ms ease;
+      }
+
+      .product-card:hover {
+        transform: translateY(-8px) rotateX(var(--tilt-y, 0deg)) rotateY(var(--tilt-x, 0deg));
+        box-shadow:
+          inset 0 1px 0 rgba(255, 255, 255, 0.92),
+          0 28px 88px rgba(0, 63, 67, 0.2);
+      }
+
+      .product-top {
+        position: relative;
+        z-index: 1;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 14px;
+        margin-bottom: 18px;
+      }
+
+      .product-top h3 {
+        margin: 0;
+        font-size: 1.08rem;
+      }
+
+      .product-kicker {
+        display: block;
+        margin-top: 5px;
+        color: var(--teal);
+        font-size: 0.72rem;
+        font-weight: 850;
+        letter-spacing: 0.08em;
+        text-transform: uppercase;
+      }
+
+      .product-icon {
+        width: 52px;
+        height: 52px;
+        flex: 0 0 auto;
+        border-radius: 999px;
+        border: 1px solid rgba(0, 91, 97, 0.34);
+        display: grid;
+        place-items: center;
+        color: var(--card-accent);
+        background: rgba(255, 255, 255, 0.58);
+      }
+
+      .product-visual {
+        position: relative;
+        z-index: 1;
+        min-height: 188px;
+        border-radius: var(--radius);
+        overflow: hidden;
+        background:
+          radial-gradient(circle at 70% 25%, rgba(255, 255, 255, 0.85), transparent 26%),
+          linear-gradient(145deg, rgba(0, 91, 97, 0.22), rgba(81, 122, 75, 0.18)),
+          url("./assets/fetchfield-hero.jpg");
+        background-size: auto, auto, 760px;
+        background-position: center;
+        box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.54);
+      }
+
+      .product-visual::before {
+        content: "";
+        position: absolute;
+        inset: 0;
+        background: linear-gradient(110deg, transparent 14%, rgba(255, 255, 255, 0.55), transparent 38%);
+        transform: translateX(-120%);
+        animation: shimmer 5.4s ease-in-out infinite;
+      }
+
+      .product-visual::after {
+        content: "";
+        position: absolute;
+        inset: auto 18px 18px;
+        height: 64px;
+        border-radius: 999px;
+        border: 1px solid rgba(255, 255, 255, 0.7);
+        background: rgba(0, 91, 97, 0.34);
+        backdrop-filter: blur(16px);
+      }
+
+      .product-card:nth-child(2) .product-visual {
+        background-position: 52% 58%;
+        filter: hue-rotate(12deg) saturate(0.9);
+      }
+
+      .product-card:nth-child(3) .product-visual {
+        background-position: 35% 60%;
+        filter: hue-rotate(-22deg) saturate(0.92);
+      }
+
+      .product-card:nth-child(4) .product-visual {
+        background-position: 72% 42%;
+        filter: saturate(0.88) contrast(1.06);
+      }
+
+      .product-visual.raincoat {
+        background:
+          radial-gradient(circle at 72% 22%, rgba(255, 255, 255, 0.92), transparent 24%),
+          linear-gradient(145deg, rgba(0, 91, 97, 0.36), rgba(110, 184, 199, 0.22)),
+          url("./assets/fetchfield-hero.jpg");
+        background-size: auto, auto, 860px;
+        background-position: center;
+      }
+
+      .product-visual.bowl {
+        background:
+          radial-gradient(circle at 66% 26%, rgba(255, 255, 255, 0.84), transparent 26%),
+          linear-gradient(145deg, rgba(0, 91, 97, 0.2), rgba(241, 180, 91, 0.18)),
+          url("./assets/fetchfield-hero.jpg");
+        background-size: auto, auto, 820px;
+        background-position: 58% 56%;
+      }
+
+      .product-visual.toy {
+        background:
+          radial-gradient(circle at 70% 28%, rgba(255, 255, 255, 0.86), transparent 25%),
+          linear-gradient(145deg, rgba(229, 111, 79, 0.25), rgba(241, 180, 91, 0.24)),
+          url("./assets/fetchfield-hero.jpg");
+        background-size: auto, auto, 780px;
+        background-position: 38% 62%;
+      }
+
+      .product-visual.accessory {
+        background:
+          radial-gradient(circle at 68% 26%, rgba(255, 255, 255, 0.88), transparent 24%),
+          linear-gradient(145deg, rgba(81, 122, 75, 0.24), rgba(0, 91, 97, 0.2)),
+          url("./assets/fetchfield-hero.jpg");
+        background-size: auto, auto, 820px;
+        background-position: 75% 42%;
+      }
+
+      .gear-shape {
+        position: absolute;
+        left: 50%;
+        top: 50%;
+        width: 112px;
+        height: 112px;
+        transform: translate(-50%, -50%);
+        color: rgba(255, 255, 255, 0.86);
+        z-index: 2;
+        filter: drop-shadow(0 20px 26px rgba(0, 30, 34, 0.18));
+      }
+
+      .product-copy {
+        position: relative;
+        z-index: 1;
+        margin: 18px 0 12px;
+        color: var(--ink-soft);
+        line-height: 1.55;
+        font-size: 0.95rem;
+      }
+
+      .product-badges {
+        position: relative;
+        z-index: 1;
+        display: flex;
+        flex-wrap: wrap;
+        gap: 8px;
+        margin: 0 0 22px;
+        padding: 0;
+        list-style: none;
+      }
+
+      .product-badges li {
+        padding: 7px 9px;
+        border-radius: 999px;
+        color: var(--card-accent);
+        background: rgba(255, 255, 255, 0.62);
+        border: 1px solid rgba(0, 91, 97, 0.12);
+        font-size: 0.76rem;
+        font-weight: 780;
+      }
+
+      .card-link {
+        position: relative;
+        z-index: 1;
+        align-self: end;
+        justify-self: end;
+        width: 40px;
+        height: 40px;
+        border-radius: 999px;
+        border: 1px solid rgba(0, 91, 97, 0.24);
+        color: var(--teal);
+        display: grid;
+        place-items: center;
+        background: rgba(255, 255, 255, 0.42);
+      }
+
+      .trust-strip {
+        padding-top: clamp(44px, 7vw, 84px);
+        padding-bottom: clamp(28px, 5vw, 56px);
+        background:
+          linear-gradient(180deg, rgba(218, 248, 250, 0.78), rgba(209, 239, 243, 0.72)),
+          repeating-linear-gradient(90deg, rgba(0, 91, 97, 0.06) 0 1px, transparent 1px 72px);
+      }
+
+      .trust-panel {
+        display: grid;
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+        gap: 1px;
+        overflow: hidden;
+        border-radius: var(--radius);
+        border: 1px solid rgba(0, 91, 97, 0.16);
+        background: rgba(255, 255, 255, 0.24);
+        backdrop-filter: blur(22px) saturate(155%);
+        -webkit-backdrop-filter: blur(22px) saturate(155%);
+      }
+
+      .metric {
+        position: relative;
+        padding: clamp(18px, 3vw, 30px);
+        background:
+          linear-gradient(135deg, rgba(255, 255, 255, 0.72), rgba(255, 255, 255, 0.16)),
+          rgba(255, 255, 255, 0.2);
+      }
+
+      .metric strong {
+        display: block;
+        color: var(--teal);
+        font-size: clamp(2rem, 4vw, 4rem);
+        line-height: 0.92;
+        font-weight: 900;
+      }
+
+      .metric span {
+        display: block;
+        margin-top: 10px;
+        color: var(--ink-soft);
+        font-size: 0.94rem;
+        line-height: 1.45;
+      }
+
+      .capabilities {
+        padding-top: clamp(24px, 4vw, 52px);
+      }
+
+      .capability-grid {
+        display: grid;
+        grid-template-columns: minmax(280px, 0.85fr) minmax(320px, 1.15fr);
+        gap: clamp(24px, 5vw, 58px);
+        align-items: stretch;
+      }
+
+      .capability-intro {
+        padding: clamp(24px, 4vw, 38px);
+        border-radius: var(--radius);
+        min-height: 420px;
+        display: grid;
+        align-content: space-between;
+      }
+
+      .capability-intro .section-title {
+        font-size: clamp(2.1rem, 4.6vw, 4.5rem);
+      }
+
+      .capability-list {
+        display: grid;
+        gap: 14px;
+      }
+
+      .capability-item {
+        position: relative;
+        min-height: 122px;
+        padding: 22px 22px 22px 72px;
+        border-radius: var(--radius);
+        border: 1px solid rgba(255, 255, 255, 0.42);
+        background:
+          linear-gradient(135deg, rgba(255, 255, 255, 0.58), rgba(255, 255, 255, 0.16)),
+          rgba(255, 255, 255, 0.16);
+        box-shadow:
+          inset 0 1px 0 rgba(255, 255, 255, 0.74),
+          0 18px 48px rgba(0, 24, 28, 0.16);
+        backdrop-filter: blur(26px) saturate(180%);
+        -webkit-backdrop-filter: blur(26px) saturate(180%);
+        overflow: hidden;
+        transition:
+          transform 200ms ease,
+          border-color 200ms ease,
+          background 200ms ease;
+      }
+
+      .capability-item::before {
+        content: attr(data-step);
+        position: absolute;
+        left: 18px;
+        top: 20px;
+        width: 34px;
+        height: 34px;
+        border-radius: 50%;
+        display: grid;
+        place-items: center;
+        color: white;
+        background: var(--teal);
+        font-size: 0.78rem;
+        font-weight: 850;
+      }
+
+      .capability-item::after {
+        content: "";
+        position: absolute;
+        inset: 0;
+        transform: translateX(-120%);
+        background: linear-gradient(100deg, transparent 8%, rgba(185, 232, 238, 0.28), transparent 40%);
+        transition: transform 560ms ease;
+      }
+
+      .capability-item:hover {
+        transform: translateX(6px);
+        border-color: rgba(255, 255, 255, 0.76);
+        background: rgba(255, 255, 255, 0.36);
+      }
+
+      .capability-item:hover::after {
+        transform: translateX(110%);
+      }
+
+      .capability-item h3,
+      .capability-item p {
+        position: relative;
+        z-index: 1;
+      }
+
+      .capability-item h3 {
+        margin: 0;
+        font-size: 1.1rem;
+      }
+
+      .capability-item p {
+        margin: 8px 0 0;
+        color: rgba(9, 47, 50, 0.78);
+        line-height: 1.55;
+        font-size: 0.94rem;
+      }
+
+      .marquee {
+        position: relative;
+        margin-top: 26px;
+        overflow: hidden;
+        border-block: 1px solid rgba(255, 255, 255, 0.26);
+        background: rgba(255, 255, 255, 0.16);
+        backdrop-filter: blur(18px);
+        -webkit-backdrop-filter: blur(18px);
+      }
+
+      .marquee-track {
+        display: flex;
+        width: max-content;
+        animation: marquee 28s linear infinite;
+      }
+
+      .marquee span {
+        padding: 16px 28px;
+        color: rgba(255, 255, 255, 0.86);
+        font-size: 0.88rem;
+        font-weight: 840;
+        letter-spacing: 0.08em;
+        text-transform: uppercase;
+        white-space: nowrap;
+      }
+
+      .process-grid {
+        display: grid;
+        grid-template-columns: repeat(5, minmax(0, 1fr));
+        gap: 14px;
+      }
+
+      .process-card {
+        position: relative;
+        min-height: 236px;
+        padding: 20px;
+        border-radius: var(--radius);
+        border: 1px solid rgba(255, 255, 255, 0.72);
+        background:
+          linear-gradient(135deg, rgba(255, 255, 255, 0.72), rgba(255, 255, 255, 0.18)),
+          rgba(255, 255, 255, 0.18);
+        box-shadow:
+          inset 0 1px 0 rgba(255, 255, 255, 0.88),
+          0 20px 58px rgba(0, 63, 67, 0.12);
+        backdrop-filter: blur(26px) saturate(170%);
+        -webkit-backdrop-filter: blur(26px) saturate(170%);
+        overflow: hidden;
+      }
+
+      .process-card::before {
+        content: "";
+        position: absolute;
+        left: 20px;
+        right: 20px;
+        top: 58px;
+        height: 2px;
+        background: linear-gradient(90deg, var(--amber), var(--water));
+        transform: scaleX(0);
+        transform-origin: left;
+        transition: transform 700ms ease;
+      }
+
+      .process-card.is-visible::before {
+        transform: scaleX(1);
+      }
+
+      .process-step {
+        display: inline-grid;
+        place-items: center;
+        width: 44px;
+        height: 44px;
+        border-radius: 50%;
+        color: white;
+        background: var(--teal);
+        font-weight: 900;
+      }
+
+      .process-card h3 {
+        margin: 58px 0 10px;
+        font-size: 1rem;
+      }
+
+      .process-card p {
+        margin: 0;
+        color: var(--ink-soft);
+        line-height: 1.55;
+        font-size: 0.91rem;
+      }
+
+      .materials {
+        overflow: hidden;
+        color: white;
+        background:
+          linear-gradient(135deg, #003f43 0%, #005d60 42%, #0f6f63 100%);
+      }
+
+      .materials::before {
+        content: "";
+        position: absolute;
+        inset: 0;
+        opacity: 0.36;
+        background-image:
+          linear-gradient(rgba(255, 255, 255, 0.08) 1px, transparent 1px),
+          linear-gradient(90deg, rgba(255, 255, 255, 0.08) 1px, transparent 1px);
+        background-size: 60px 60px;
+        mask-image: radial-gradient(circle at 70% 42%, black, transparent 68%);
+      }
+
+      .materials-grid {
+        position: relative;
+        display: grid;
+        grid-template-columns: minmax(280px, 0.82fr) minmax(320px, 1fr);
+        gap: clamp(34px, 7vw, 96px);
+        align-items: center;
+      }
+
+      .materials .section-title,
+      .materials .section-text {
+        color: white;
+      }
+
+      .materials .section-text {
+        color: rgba(255, 255, 255, 0.82);
+      }
+
+      .proof-row {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 18px;
+        margin-top: 40px;
+      }
+
+      .proof {
+        padding: 16px;
+        border-top: 1px solid rgba(255, 255, 255, 0.25);
+      }
+
+      .proof svg {
+        width: 42px;
+        height: 42px;
+        margin-bottom: 14px;
+        color: var(--water);
+      }
+
+      .proof strong {
+        display: block;
+        font-size: 0.98rem;
+      }
+
+      .proof span {
+        display: block;
+        margin-top: 8px;
+        color: rgba(255, 255, 255, 0.7);
+        font-size: 0.86rem;
+        line-height: 1.45;
+      }
+
+      .liquid-sample {
+        position: relative;
+        min-height: 420px;
+      }
+
+      .liquid-drop {
+        position: absolute;
+        inset: 6% 0 0 8%;
+        border-radius: 44% 56% 48% 52% / 50% 44% 56% 50%;
+        background:
+          radial-gradient(circle at 28% 22%, rgba(255, 255, 255, 0.86), rgba(255, 255, 255, 0.22) 18%, transparent 32%),
+          radial-gradient(circle at 72% 68%, rgba(255, 255, 255, 0.54), transparent 22%),
+          linear-gradient(135deg, rgba(255, 255, 255, 0.72), rgba(196, 238, 244, 0.22));
+        border: 1px solid rgba(255, 255, 255, 0.62);
+        box-shadow:
+          inset 18px 24px 44px rgba(255, 255, 255, 0.38),
+          inset -22px -26px 54px rgba(0, 63, 67, 0.24),
+          0 38px 110px rgba(0, 24, 28, 0.32);
+        backdrop-filter: blur(6px) saturate(155%);
+        animation: liquidPulse 7s ease-in-out infinite;
+      }
+
+      .liquid-drop::before,
+      .liquid-drop::after {
+        content: "";
+        position: absolute;
+        border-radius: 50%;
+        border: 1px solid rgba(255, 255, 255, 0.62);
+        background: rgba(255, 255, 255, 0.28);
+        box-shadow:
+          inset 8px 10px 18px rgba(255, 255, 255, 0.42),
+          0 18px 36px rgba(0, 26, 30, 0.18);
+      }
+
+      .liquid-drop::before {
+        width: 56px;
+        height: 56px;
+        right: 1%;
+        top: 4%;
+      }
+
+      .liquid-drop::after {
+        width: 38px;
+        height: 38px;
+        left: 7%;
+        bottom: 10%;
+      }
+
+      .material-swatches {
+        position: absolute;
+        z-index: 2;
+        right: 6%;
+        bottom: 8%;
+        width: min(280px, 62%);
+        padding: 18px;
+        border-radius: var(--radius);
+      }
+
+      .material-swatches h3 {
+        position: relative;
+        z-index: 1;
+        margin: 0 0 12px;
+        color: var(--ink);
+      }
+
+      .swatch {
+        position: relative;
+        z-index: 1;
+        display: grid;
+        grid-template-columns: 42px 1fr;
+        gap: 12px;
+        align-items: center;
+        padding: 10px 0;
+        border-top: 1px solid rgba(9, 47, 50, 0.1);
+      }
+
+      .swatch:first-of-type {
+        border-top: 0;
+      }
+
+      .swatch-dot {
+        width: 42px;
+        height: 42px;
+        border-radius: 50%;
+        background: var(--swatch);
+        box-shadow: inset 0 1px 10px rgba(255, 255, 255, 0.55);
+      }
+
+      .swatch span {
+        color: var(--ink-soft);
+        font-size: 0.88rem;
+      }
+
+      .story {
+        padding-bottom: 0;
+      }
+
+      .story-grid {
+        display: grid;
+        grid-template-columns: minmax(280px, 0.78fr) minmax(340px, 1fr);
+        gap: clamp(34px, 7vw, 84px);
+        align-items: center;
+      }
+
+      .story-copy {
+        padding: 26px 0;
+      }
+
+      .market-tags {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 10px;
+        margin: 24px 0 30px;
+        padding: 0;
+        list-style: none;
+      }
+
+      .market-tags li {
+        padding: 10px 13px;
+        border-radius: 999px;
+        border: 1px solid rgba(255, 255, 255, 0.42);
+        color: white;
+        background:
+          linear-gradient(135deg, rgba(255, 255, 255, 0.3), rgba(255, 255, 255, 0.08)),
+          rgba(255, 255, 255, 0.14);
+        backdrop-filter: blur(18px) saturate(160%);
+        -webkit-backdrop-filter: blur(18px) saturate(160%);
+        font-size: 0.84rem;
+        font-weight: 780;
+      }
+
+      .story-photo {
+        min-height: 470px;
+        border-radius: 46% 0 0 46%;
+        background-image:
+          linear-gradient(90deg, rgba(244, 251, 252, 0.12), rgba(244, 251, 252, 0)),
+          url("./assets/fetchfield-hero.jpg");
+        background-size: cover;
+        background-position: center;
+        box-shadow: var(--shadow);
+      }
+
+      .selector {
+        display: grid;
+        grid-template-columns: 0.8fr 1.2fr;
+        gap: 22px;
+        margin-top: 34px;
+      }
+
+      .kit-tabs {
+        display: grid;
+        gap: 10px;
+      }
+
+      .kit-tab {
+        min-height: 54px;
+        border: 1px solid rgba(0, 91, 97, 0.16);
+        border-radius: var(--radius);
+        padding: 0 16px;
+        text-align: left;
+        color: var(--ink);
+        background: rgba(255, 255, 255, 0.62);
+        cursor: pointer;
+        font-weight: 750;
+        transition:
+          background 180ms ease,
+          color 180ms ease,
+          transform 180ms ease;
+      }
+
+      .kit-tab:hover,
+      .kit-tab.is-active {
+        color: white;
+        background: var(--teal);
+        transform: translateX(4px);
+      }
+
+      .kit-panel {
+        min-height: 246px;
+        padding: 24px;
+        border-radius: var(--radius);
+      }
+
+      .kit-panel h3 {
+        position: relative;
+        z-index: 1;
+        margin: 0;
+        font-size: clamp(1.45rem, 2.6vw, 2.4rem);
+      }
+
+      .kit-panel p {
+        position: relative;
+        z-index: 1;
+        margin: 16px 0 0;
+        color: var(--ink-soft);
+        line-height: 1.64;
+      }
+
+      .kit-list {
+        position: relative;
+        z-index: 1;
+        display: flex;
+        flex-wrap: wrap;
+        gap: 10px;
+        margin-top: 22px;
+        padding: 0;
+        list-style: none;
+      }
+
+      .kit-list li {
+        padding: 9px 12px;
+        border-radius: 999px;
+        color: var(--teal);
+        background: rgba(0, 91, 97, 0.08);
+        font-size: 0.86rem;
+        font-weight: 760;
+      }
+
+      .newsletter {
+        padding-top: 0;
+      }
+
+      .newsletter-bar {
+        display: grid;
+        grid-template-columns: 0.75fr 1.25fr;
+        gap: 26px;
+        align-items: center;
+        padding: clamp(22px, 4vw, 34px);
+        border-radius: var(--radius);
+      }
+
+      .newsletter-bar h2 {
+        position: relative;
+        z-index: 1;
+        margin: 0;
+        font-size: clamp(1.8rem, 3.4vw, 3.1rem);
+        line-height: 1;
+      }
+
+      .newsletter-bar p {
+        position: relative;
+        z-index: 1;
+        margin: 10px 0 0;
+        color: var(--ink-soft);
+      }
+
+      .signup-form {
+        position: relative;
+        z-index: 1;
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 12px;
+      }
+
+      .signup-form input,
+      .signup-form select,
+      .signup-form textarea {
+        min-height: 56px;
+        width: 100%;
+        border: 1px solid rgba(0, 91, 97, 0.16);
+        border-radius: var(--radius);
+        padding: 0 18px;
+        color: var(--ink);
+        background:
+          linear-gradient(135deg, rgba(255, 255, 255, 0.76), rgba(255, 255, 255, 0.24)),
+          rgba(255, 255, 255, 0.18);
+        backdrop-filter: blur(14px);
+        -webkit-backdrop-filter: blur(14px);
+        outline: none;
+      }
+
+      .signup-form select {
+        appearance: none;
+        background-image:
+          linear-gradient(45deg, transparent 50%, var(--teal) 50%),
+          linear-gradient(135deg, var(--teal) 50%, transparent 50%);
+        background-position:
+          calc(100% - 22px) 24px,
+          calc(100% - 16px) 24px;
+        background-size: 6px 6px;
+        background-repeat: no-repeat;
+      }
+
+      .signup-form textarea {
+        min-height: 112px;
+        padding-top: 16px;
+        resize: vertical;
+      }
+
+      .signup-form input:focus,
+      .signup-form select:focus,
+      .signup-form textarea:focus {
+        border-color: rgba(0, 91, 97, 0.52);
+        box-shadow: 0 0 0 4px rgba(0, 91, 97, 0.12);
+      }
+
+      .signup-form .button {
+        min-height: 56px;
+        white-space: nowrap;
+      }
+
+      .form-wide {
+        grid-column: 1 / -1;
+      }
+
+      .form-message {
+        grid-column: 1 / -1;
+        min-height: 22px;
+        color: var(--teal);
+        font-size: 0.9rem;
+        font-weight: 700;
+      }
+
+      .footer {
+        padding: 42px clamp(18px, 5vw, 72px);
+        color: white;
+        background:
+          linear-gradient(135deg, rgba(0, 52, 56, 0.98), rgba(0, 91, 97, 0.92) 50%, rgba(6, 45, 48, 0.98)),
+          url("./assets/fetchfield-hero.jpg");
+        background-size: auto, cover;
+        background-position: center bottom;
+      }
+
+      .footer-grid {
+        width: min(1240px, 100%);
+        margin: 0 auto;
+        display: grid;
+        grid-template-columns: 1.3fr repeat(3, 0.7fr);
+        gap: 36px;
+      }
+
+      .footer-brand {
+        display: flex;
+        align-items: center;
+        gap: 12px;
+        color: white;
+        font-size: 1.08rem;
+        font-weight: 900;
+        letter-spacing: 0.08em;
+      }
+
+      .footer .brand-mark {
+        color: var(--water);
+      }
+
+      .footer p {
+        color: rgba(255, 255, 255, 0.72);
+        line-height: 1.6;
+      }
+
+      .footer h3 {
+        margin: 0 0 14px;
+        font-size: 0.96rem;
+      }
+
+      .footer a,
+      .footer span {
+        display: block;
+        color: rgba(255, 255, 255, 0.7);
+        line-height: 1.9;
+        font-size: 0.94rem;
+      }
+
+      .footer-bottom {
+        width: min(1240px, 100%);
+        margin: 34px auto 0;
+        padding-top: 18px;
+        border-top: 1px solid rgba(255, 255, 255, 0.18);
+        display: flex;
+        justify-content: space-between;
+        gap: 16px;
+        color: rgba(255, 255, 255, 0.64);
+        font-size: 0.88rem;
+      }
+
+      .reveal {
+        opacity: 1;
+        transform: translateY(0);
+        transition:
+          opacity 700ms ease,
+          transform 700ms ease;
+      }
+
+      .motion-ready .reveal {
+        opacity: 1;
+        transform: translateY(12px);
+      }
+
+      .motion-ready .reveal.is-visible {
+        opacity: 1;
+        transform: translateY(0);
+      }
+
+      .reveal.delay-1 {
+        transition-delay: 90ms;
+      }
+
+      .reveal.delay-2 {
+        transition-delay: 180ms;
+      }
+
+      .reveal.delay-3 {
+        transition-delay: 270ms;
+      }
+
+      @keyframes drop {
+        0%,
+        100% {
+          transform: translateY(-4px);
+        }
+
+        50% {
+          transform: translateY(6px);
+        }
+      }
+
+      @keyframes trailMove {
+        to {
+          stroke-dashoffset: -88;
+        }
+      }
+
+      @keyframes glassSweep {
+        0%,
+        62% {
+          transform: translateX(-150%);
+        }
+
+        78%,
+        100% {
+          transform: translateX(150%);
+        }
+      }
+
+      @keyframes glassDrift {
+        0%,
+        100% {
+          border-radius: 42% 58% 56% 44% / 44% 44% 56% 56%;
+          transform: translate(-50%, -50%) rotate(0deg);
+        }
+
+        50% {
+          border-radius: 58% 42% 44% 56% / 52% 60% 40% 48%;
+          transform: translate(-48%, -52%) rotate(-2deg);
+        }
+      }
+
+      @keyframes rainFall {
+        from {
+          transform: translate3d(0, -18vh, 0) rotate(13deg);
+        }
+
+        to {
+          transform: translate3d(-12vw, 128vh, 0) rotate(13deg);
+        }
+      }
+
+      @keyframes shimmer {
+        0%,
+        42% {
+          transform: translateX(-120%);
+        }
+
+        68%,
+        100% {
+          transform: translateX(120%);
+        }
+      }
+
+      @keyframes liquidPulse {
+        0%,
+        100% {
+          border-radius: 44% 56% 48% 52% / 50% 44% 56% 50%;
+          transform: translate3d(0, 0, 0) rotate(0deg);
+        }
+
+        50% {
+          border-radius: 52% 48% 55% 45% / 44% 55% 45% 56%;
+          transform: translate3d(-10px, 8px, 0) rotate(-2deg);
+        }
+      }
+
+      @keyframes marquee {
+        from {
+          transform: translateX(0);
+        }
+
+        to {
+          transform: translateX(-50%);
+        }
+      }
+
+      @keyframes riverFlow {
+        from {
+          transform: translateX(0);
+        }
+
+        to {
+          transform: translateX(calc(-50% - 8px));
+        }
+      }
+
+      @media (prefers-reduced-motion: reduce) {
+        *,
+        *::before,
+        *::after {
+          animation-duration: 0.01ms !important;
+          animation-iteration-count: 1 !important;
+          scroll-behavior: auto !important;
+          transition-duration: 0.01ms !important;
+        }
+      }
+
+      @media (max-width: 1020px) {
+        .nav {
+          grid-template-columns: 1fr auto;
+        }
+
+        .nav-links {
+          display: none;
+        }
+
+        .hero-inner,
+        .materials-grid,
+        .story-grid,
+        .selector,
+        .newsletter-bar,
+        .capability-grid {
+          grid-template-columns: 1fr;
+        }
+
+        .field-note {
+          max-width: 420px;
+          margin: 0 0 38px;
+        }
+
+        .products-grid {
+          grid-template-columns: repeat(2, minmax(0, 1fr));
+        }
+
+        .trust-panel,
+        .process-grid {
+          grid-template-columns: repeat(2, minmax(0, 1fr));
+        }
+
+        .story-photo {
+          min-height: 360px;
+          border-radius: var(--radius);
+        }
+
+        .footer-grid {
+          grid-template-columns: repeat(2, 1fr);
+        }
+      }
+
+      @media (max-width: 680px) {
+        .nav-wrap {
+          top: 12px;
+          padding: 0 12px;
+        }
+
+        .brand {
+          min-height: 58px;
+          padding: 10px 14px;
+        }
+
+        .brand span {
+          font-size: 0.92rem;
+        }
+
+        .brand-mark {
+          width: 38px;
+        }
+
+        .nav-actions {
+          min-height: 58px;
+          padding: 0 10px;
+          gap: 4px;
+        }
+
+        .hero {
+          padding: 112px 18px 40px;
+        }
+
+        .hero-inner {
+          gap: 18px;
+        }
+
+        .hero-copy {
+          padding-bottom: 16px;
+        }
+
+        h1 {
+          font-size: clamp(3rem, 16.4vw, 4.35rem);
+          max-width: 100%;
+        }
+
+        .tagline {
+          max-width: 330px;
+          font-size: clamp(1.55rem, 8vw, 2.15rem);
+        }
+
+        .hero-subcopy {
+          max-width: 100%;
+        }
+
+        .hero-actions {
+          display: grid;
+          grid-template-columns: 1fr;
+        }
+
+        .button {
+          width: 100%;
+          justify-content: center;
+        }
+
+        .field-note {
+          margin-bottom: 72px;
+        }
+
+        .scroll-cue,
+        .trail-line {
+          display: none;
+        }
+
+        .section {
+          padding: 64px 18px;
+        }
+
+        .section-head {
+          display: block;
+        }
+
+        .status-chip {
+          margin-top: 18px;
+        }
+
+        .products-grid,
+        .proof-row,
+        .trust-panel,
+        .process-grid,
+        .footer-grid {
+          grid-template-columns: 1fr;
+        }
+
+        .product-card {
+          min-height: 390px;
+        }
+
+        .liquid-sample {
+          min-height: 340px;
+        }
+
+        .material-swatches {
+          width: 80%;
+          right: 2%;
+        }
+
+        .signup-form {
+          grid-template-columns: 1fr;
+        }
+
+        .capability-intro {
+          min-height: auto;
+        }
+
+        .capability-item {
+          padding-left: 64px;
+        }
+
+        .marquee span {
+          padding: 14px 20px;
+        }
+
+        .footer-bottom {
+          display: block;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="scroll-progress" aria-hidden="true"></div>
+    <div class="ambient-glow" aria-hidden="true"></div>
+    <div class="site-shell">
+      <header class="nav-wrap" aria-label="Site header">
+        <nav class="nav" aria-label="Primary navigation">
+          <a class="brand" href="#top" aria-label="FetchField.com home">
+            <svg class="brand-mark" viewBox="0 0 96 56" aria-hidden="true">
+              <path d="M12 33c9-1 15-6 20-15 3-5 8-8 14-8h12c7 0 12 4 16 11l7 1c3 1 5 3 5 6 0 2-1 4-4 4h-7c-4 8-11 12-22 12H40c-9 0-15 2-22 8l-6-5 8-9-8-5Z" fill="currentColor" />
+              <path d="M38 44 31 55M61 43l8 12M18 31 4 25M77 31l15 10" stroke="currentColor" stroke-width="5" stroke-linecap="round" />
+            </svg>
+            <span>FETCHFIELD.COM</span>
+          </a>
+          <div class="nav-links">
+            <a href="#shop">Products</a>
+            <a href="#capabilities">OEM/ODM</a>
+            <a href="#materials">Quality</a>
+            <a href="#process">Process</a>
+            <a href="#contact">RFQ</a>
+          </div>
+          <div class="nav-actions" aria-label="Quick actions">
+            <a class="icon-btn" href="#shop" aria-label="View products">
+              <svg width="21" height="21" viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M4 6h16M4 12h16M4 18h10" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+              </svg>
+            </a>
+            <a class="icon-btn" href="#contact" aria-label="Request a quotation">
+              <svg width="21" height="21" viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M4 6h16v12H4V6Z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" />
+                <path d="m4 7 8 6 8-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </a>
+          </div>
+        </nav>
+      </header>
+
+      <main id="top">
+        <section class="hero" aria-label="FetchField.com introduction">
+          <div class="hero-inner">
+            <div class="hero-copy reveal">
+              <h1>FetchField</h1>
+              <p class="tagline">Pet rainwear, bowls and toys for global shelves.</p>
+              <p class="hero-subcopy">We help European and North American pet brands, retailers and distributors build weather-ready dog product lines with OEM/ODM support, flexible packaging and export-focused quality control.</p>
+              <div class="hero-actions">
+                <a class="button" href="#shop">
+                  View product lines
+                  <svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="M5 12h14m-6-6 6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                  </svg>
+                </a>
+                <a class="button secondary" href="#contact">Request catalogue</a>
+              </div>
+            </div>
+            <aside class="field-note glass reveal" aria-label="Launch note">
+              <h2>Export-ready dog essentials, built around your brand.</h2>
+              <p>Custom colors, private labels, retail packaging and sample development across raincoats, bowls, toys and outdoor accessories.</p>
+            </aside>
+          </div>
+          <div class="weather-layer" aria-hidden="true">
+            <span class="rain-streak"></span>
+            <span class="rain-streak"></span>
+            <span class="rain-streak"></span>
+            <span class="rain-streak"></span>
+            <span class="rain-streak"></span>
+            <span class="rain-streak"></span>
+            <span class="rain-streak"></span>
+            <span class="rain-streak"></span>
+          </div>
+          <a class="scroll-cue" href="#shop" aria-label="Scroll to products">
+            <svg width="20" height="26" viewBox="0 0 20 26" aria-hidden="true">
+              <path d="M10 2v20m0 0 6-6m-6 6-6-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+          </a>
+          <svg class="trail-line" viewBox="0 0 440 160" aria-hidden="true">
+            <path d="M30 120c66-62 100 21 158-24 40-31 22-72 91-64 48 6 77 41 130-7" />
+            <circle cx="404" cy="25" r="10" />
+            <circle cx="421" cy="40" r="7" />
+            <circle cx="390" cy="43" r="6" />
+          </svg>
+        </section>
+
+        <section class="section trust-strip" aria-label="B2B supply highlights">
+          <div class="section-inner trust-panel reveal">
+            <div class="metric">
+              <strong data-count="3">3</strong>
+              <span>Core product families: raincoats, bowls and toys.</span>
+            </div>
+            <div class="metric">
+              <strong data-count="30">30</strong>
+              <span>Day target for first sample rounds on standard briefs.</span>
+            </div>
+            <div class="metric">
+              <strong data-count="12">12</strong>
+              <span>Retail packaging formats supported for private-label programs.</span>
+            </div>
+            <div class="metric">
+              <strong data-count="2">2</strong>
+              <span>Primary market focus: Europe and North America.</span>
+            </div>
+          </div>
+        </section>
+
+        <section class="section" id="shop">
+          <div class="section-inner">
+            <div class="section-head reveal">
+              <div>
+                <h2 class="section-title">Product lines buyers can build around.</h2>
+                <p class="section-text">Focused dog product families for private-label collections, retail seasonal drops and distributor catalogues, with practical materials and packaging options from day one.</p>
+              </div>
+              <div class="status-chip">OEM/ODM available</div>
+            </div>
+            <div class="products-grid">
+              <article class="product-card glass reveal" style="--card-accent: #005b61">
+                <div class="product-top">
+                  <span class="product-icon" aria-hidden="true">
+                    <svg width="28" height="28" viewBox="0 0 24 24">
+                      <path d="M7 6 4 10l3 2v7h10v-7l3-2-3-4-3 2h-4L7 6Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" />
+                      <path d="M10 8c1.2 1 2.8 1 4 0" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" />
+                    </svg>
+                  </span>
+                  <h3>Pet Raincoats<span class="product-kicker">Waterproof shells</span></h3>
+                </div>
+                <div class="product-visual raincoat" aria-hidden="true">
+                  <svg class="gear-shape" viewBox="0 0 120 120">
+                    <path d="M30 31 47 20h26l17 11 15 26-17 11-8-13v40H40V55l-8 13-17-11 15-26Z" fill="currentColor" opacity=".84" />
+                    <path d="M47 22c4 8 22 8 26 0M48 53h24M48 70h24" fill="none" stroke="#004f55" stroke-width="5" stroke-linecap="round" />
+                  </svg>
+                </div>
+                <p class="product-copy">Lightweight dog raincoats with waterproof fabric, reflective trims, adjustable belly straps and seasonal colorways for retail programs.</p>
+                <ul class="product-badges">
+                  <li>PU/PVC options</li>
+                  <li>Custom sizes</li>
+                  <li>Reflective tape</li>
+                </ul>
+                <span class="card-link" aria-hidden="true">
+                  <svg width="21" height="21" viewBox="0 0 24 24">
+                    <path d="M5 12h14m-6-6 6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                  </svg>
+                </span>
+              </article>
+
+              <article class="product-card glass reveal" style="--card-accent: #336f68">
+                <div class="product-top">
+                  <span class="product-icon" aria-hidden="true">
+                    <svg width="28" height="28" viewBox="0 0 24 24">
+                      <ellipse cx="12" cy="8" rx="7" ry="3.5" fill="none" stroke="currentColor" stroke-width="1.8" />
+                      <path d="M5 8v6c0 2 3 3.5 7 3.5s7-1.5 7-3.5V8" fill="none" stroke="currentColor" stroke-width="1.8" />
+                    </svg>
+                  </span>
+                  <h3>Dog Bowls<span class="product-kicker">Feeding & hydration</span></h3>
+                </div>
+                <div class="product-visual bowl" aria-hidden="true">
+                  <svg class="gear-shape" viewBox="0 0 120 120">
+                    <ellipse cx="60" cy="48" rx="42" ry="18" fill="currentColor" opacity=".82" />
+                    <path d="M22 48c4 27 18 41 38 41s34-14 38-41" fill="currentColor" opacity=".72" />
+                    <ellipse cx="60" cy="47" rx="29" ry="9" fill="#004f55" opacity=".72" />
+                  </svg>
+                </div>
+                <p class="product-copy">Stainless steel, silicone and collapsible bowl programs for travel, home feeding, hydration sets and giftable bundles.</p>
+                <ul class="product-badges">
+                  <li>Food-contact materials</li>
+                  <li>Color matching</li>
+                  <li>Retail sleeves</li>
+                </ul>
+                <span class="card-link" aria-hidden="true">
+                  <svg width="21" height="21" viewBox="0 0 24 24">
+                    <path d="M5 12h14m-6-6 6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                  </svg>
+                </span>
+              </article>
+
+              <article class="product-card glass reveal" style="--card-accent: #517a4b">
+                <div class="product-top">
+                  <span class="product-icon" aria-hidden="true">
+                    <svg width="28" height="28" viewBox="0 0 24 24">
+                      <circle cx="10" cy="12" r="5" fill="none" stroke="currentColor" stroke-width="1.8" />
+                      <path d="M14 15c3 0 5 2 6 5M6 9c2 1 5 1 8-1M6 15c2-1 5-1 8 1" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" />
+                    </svg>
+                  </span>
+                  <h3>Dog Toys<span class="product-kicker">Play & training</span></h3>
+                </div>
+                <div class="product-visual toy" aria-hidden="true">
+                  <svg class="gear-shape" viewBox="0 0 120 120">
+                    <circle cx="54" cy="55" r="33" fill="currentColor" opacity=".84" />
+                    <path d="M31 35c15 22 30 38 52 50M82 28C62 44 47 60 32 82" fill="none" stroke="#7a4f12" stroke-width="5" stroke-linecap="round" opacity=".54" />
+                    <path d="M80 78c13 2 22 9 25 21" fill="none" stroke="currentColor" stroke-width="10" stroke-linecap="round" />
+                  </svg>
+                </div>
+                <p class="product-copy">Chew, fetch, rope and enrichment toys designed for training sets, holiday assortments and durable everyday play ranges.</p>
+                <ul class="product-badges">
+                  <li>TPR & rope</li>
+                  <li>Assorted sets</li>
+                  <li>Brand hangtags</li>
+                </ul>
+                <span class="card-link" aria-hidden="true">
+                  <svg width="21" height="21" viewBox="0 0 24 24">
+                    <path d="M5 12h14m-6-6 6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                  </svg>
+                </span>
+              </article>
+
+              <article class="product-card glass reveal" style="--card-accent: #d99237">
+                <div class="product-top">
+                  <span class="product-icon" aria-hidden="true">
+                    <svg width="28" height="28" viewBox="0 0 24 24">
+                      <path d="M6 6h12l-2 12H8L6 6Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" />
+                      <path d="M9 6a3 3 0 0 1 6 0M8 12h8" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" />
+                    </svg>
+                  </span>
+                  <h3>Outdoor Add-ons<span class="product-kicker">Sets & accessories</span></h3>
+                </div>
+                <div class="product-visual accessory" aria-hidden="true">
+                  <svg class="gear-shape" viewBox="0 0 120 120">
+                    <path d="M25 35h70l-9 56H34L25 35Z" fill="currentColor" opacity=".82" />
+                    <path d="M42 35c0-12 36-12 36 0M38 58h44M42 74h36" fill="none" stroke="#315b35" stroke-width="5" stroke-linecap="round" />
+                  </svg>
+                </div>
+                <p class="product-copy">Leashes, waste-bag holders, drying towels and bundled outdoor sets that help buyers create a coherent shelf story.</p>
+                <ul class="product-badges">
+                  <li>Bundle planning</li>
+                  <li>Hardware options</li>
+                  <li>Gift sets</li>
+                </ul>
+                <span class="card-link" aria-hidden="true">
+                  <svg width="21" height="21" viewBox="0 0 24 24">
+                    <path d="M5 12h14m-6-6 6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                  </svg>
+                </span>
+              </article>
+            </div>
+            <div class="product-river" aria-label="Fast-moving product customisation options">
+              <div class="river-track">
+                <div class="river-pill" style="--pill-color: #005b61"><i></i><strong>Waterproof shells</strong><span>Raincoat fabric options</span></div>
+                <div class="river-pill" style="--pill-color: #f1b45b"><i></i><strong>Retail-ready sleeves</strong><span>Bowl packaging systems</span></div>
+                <div class="river-pill" style="--pill-color: #e56f4f"><i></i><strong>TPR play textures</strong><span>Dog toy assortments</span></div>
+                <div class="river-pill" style="--pill-color: #517a4b"><i></i><strong>Outdoor bundle kits</strong><span>Accessory range planning</span></div>
+                <div class="river-pill" style="--pill-color: #6eb8c7"><i></i><strong>Private label marks</strong><span>Logo and color control</span></div>
+                <div class="river-pill" style="--pill-color: #005b61"><i></i><strong>Waterproof shells</strong><span>Raincoat fabric options</span></div>
+                <div class="river-pill" style="--pill-color: #f1b45b"><i></i><strong>Retail-ready sleeves</strong><span>Bowl packaging systems</span></div>
+                <div class="river-pill" style="--pill-color: #e56f4f"><i></i><strong>TPR play textures</strong><span>Dog toy assortments</span></div>
+                <div class="river-pill" style="--pill-color: #517a4b"><i></i><strong>Outdoor bundle kits</strong><span>Accessory range planning</span></div>
+                <div class="river-pill" style="--pill-color: #6eb8c7"><i></i><strong>Private label marks</strong><span>Logo and color control</span></div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section class="section capabilities" id="capabilities">
+          <div class="section-inner capability-grid">
+            <div class="capability-intro glass reveal">
+              <div>
+                <h2 class="section-title">OEM and ODM support from idea to shelf.</h2>
+                <p class="section-text">For buyers who need more than a catalogue, FetchField.com helps shape product details, materials, color stories and packaging so each range fits the channel it is built for.</p>
+              </div>
+              <a class="button" href="#contact">Start an RFQ</a>
+            </div>
+            <div class="capability-list">
+              <article class="capability-item reveal delay-1" data-step="01">
+                <h3>Private-label product development</h3>
+                <p>Adapt raincoat patterns, bowl formats, toy assortments, colors and accessories for your brand positioning and target retail price.</p>
+              </article>
+              <article class="capability-item reveal delay-2" data-step="02">
+                <h3>Packaging and merchandising</h3>
+                <p>Hangtags, belly bands, printed boxes, carton marks and ready-to-ship bundle structures for online, specialty retail and distributor channels.</p>
+              </article>
+              <article class="capability-item reveal delay-3" data-step="03">
+                <h3>Export-focused documentation</h3>
+                <p>Clear spec sheets, sample notes, QC checkpoints and shipment communication built for overseas procurement teams.</p>
+              </article>
+            </div>
+          </div>
+          <div class="marquee" aria-hidden="true">
+            <div class="marquee-track">
+              <span>Pet Raincoats</span>
+              <span>Dog Bowls</span>
+              <span>Dog Toys</span>
+              <span>Private Label</span>
+              <span>Retail Packaging</span>
+              <span>EU & North America</span>
+              <span>Pet Raincoats</span>
+              <span>Dog Bowls</span>
+              <span>Dog Toys</span>
+              <span>Private Label</span>
+              <span>Retail Packaging</span>
+              <span>EU & North America</span>
+            </div>
+          </div>
+        </section>
+
+        <section class="section materials" id="materials">
+          <div class="section-inner materials-grid">
+            <div class="reveal">
+              <h2 class="section-title">Quality that makes reorders easier.</h2>
+              <p class="section-text">Materials are selected for real pet use and repeat handling: waterproof coatings for rainwear, food-contact bowl materials, durable toy textures and packaging that survives freight.</p>
+              <div class="proof-row">
+                <div class="proof">
+                  <svg viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="M19 5C9 6 5 11 5 20c9 0 14-4 14-15Z" fill="none" stroke="currentColor" stroke-width="1.8" />
+                    <path d="M5 20 15 10" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" />
+                  </svg>
+                  <strong>Material matching</strong>
+                  <span>Rainwear shells, silicone, stainless steel, TPR and cotton rope options.</span>
+                </div>
+                <div class="proof">
+                  <svg viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="M12 3s7 7 7 12a7 7 0 0 1-14 0c0-5 7-12 7-12Z" fill="none" stroke="currentColor" stroke-width="1.8" />
+                  </svg>
+                  <strong>Functional testing</strong>
+                  <span>Water resistance, seam checks, strap pull points and toy durability reviews.</span>
+                </div>
+                <div class="proof">
+                  <svg viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="m5 13 4 4L19 7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                  </svg>
+                  <strong>Shipment control</strong>
+                  <span>Pre-shipment inspection points, carton checks and buyer-facing spec sheets.</span>
+                </div>
+              </div>
+            </div>
+            <div class="liquid-sample reveal" aria-hidden="true">
+              <div class="liquid-drop"></div>
+              <div class="material-swatches glass">
+                <h3>Material palette</h3>
+                <div class="swatch" style="--swatch: #005b61">
+                  <i class="swatch-dot"></i>
+                  <span>Waterproof raincoat shell fabric</span>
+                </div>
+                <div class="swatch" style="--swatch: #517a4b">
+                  <i class="swatch-dot"></i>
+                  <span>Food-safe silicone and bowl accents</span>
+                </div>
+                <div class="swatch" style="--swatch: #f1b45b">
+                  <i class="swatch-dot"></i>
+                  <span>High-visibility toy and trim colors</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section class="section" id="process">
+          <div class="section-inner">
+            <div class="section-head reveal">
+              <div>
+                <h2 class="section-title">A clear path from brief to shipment.</h2>
+                <p class="section-text">The procurement flow is designed for overseas buyers who need fast sample alignment, transparent specifications and repeatable production communication.</p>
+              </div>
+              <div class="status-chip">B2B workflow</div>
+            </div>
+            <div class="process-grid">
+              <article class="process-card reveal">
+                <span class="process-step">1</span>
+                <h3>Range brief</h3>
+                <p>Share target market, product type, budget, quantities and packaging needs.</p>
+              </article>
+              <article class="process-card reveal delay-1">
+                <span class="process-step">2</span>
+                <h3>Sampling</h3>
+                <p>Confirm materials, colors, logo placement and functional details.</p>
+              </article>
+              <article class="process-card reveal delay-2">
+                <span class="process-step">3</span>
+                <h3>Pre-production</h3>
+                <p>Lock specs, artwork, test requirements, carton marks and lead times.</p>
+              </article>
+              <article class="process-card reveal delay-3">
+                <span class="process-step">4</span>
+                <h3>Production QC</h3>
+                <p>Review checkpoints for workmanship, packaging and order consistency.</p>
+              </article>
+              <article class="process-card reveal delay-3">
+                <span class="process-step">5</span>
+                <h3>Export handoff</h3>
+                <p>Coordinate packing list, shipment schedule and reorder references.</p>
+              </article>
+            </div>
+          </div>
+        </section>
+
+        <section class="section story" id="about">
+          <div class="section-inner story-grid">
+            <div class="story-copy reveal">
+              <h2 class="section-title">Designed for outdoor pet shoppers in Europe and North America.</h2>
+              <p class="section-text">Rainy school runs, muddy parks, weekend trails and compact apartment living shape the product brief. We turn those use cases into practical dog rainwear, bowls, toys and accessories buyers can merchandise with confidence.</p>
+              <p class="section-text">Collections can be built for specialty pet stores, online marketplaces, outdoor retailers, supermarkets and seasonal promotional programs.</p>
+              <ul class="market-tags">
+                <li>Specialty pet retail</li>
+                <li>Amazon-ready bundles</li>
+                <li>Outdoor lifestyle stores</li>
+                <li>Seasonal rainwear drops</li>
+              </ul>
+              <a class="button" href="#contact">Plan a range</a>
+            </div>
+            <div class="story-photo reveal" aria-label="Owner and dog looking across a mountain lake"></div>
+          </div>
+        </section>
+
+        <section class="section" id="field-kits">
+          <div class="section-inner">
+            <div class="section-head reveal">
+              <div>
+                <h2 class="section-title">Build the right product mix for your channel.</h2>
+                <p class="section-text">Use the selector to frame a starter assortment before sending an inquiry. Each mix can be adjusted by size, material, color, logo and packaging.</p>
+              </div>
+            </div>
+            <div class="selector reveal">
+              <div class="kit-tabs" role="tablist" aria-label="Field kit selector">
+                <button class="kit-tab is-active" type="button" role="tab" aria-selected="true" data-kit="rainwear">Rainwear Launch</button>
+                <button class="kit-tab" type="button" role="tab" aria-selected="false" data-kit="hydration">Hydration Range</button>
+                <button class="kit-tab" type="button" role="tab" aria-selected="false" data-kit="play">Toy Capsule</button>
+              </div>
+              <div class="kit-panel glass" role="tabpanel" aria-live="polite">
+                <h3 id="kit-title">Rainwear Launch</h3>
+                <p id="kit-copy">A focused weather collection for autumn/winter merchandising, built around adjustable pet raincoats and matching outdoor accessories.</p>
+                <ul class="kit-list" id="kit-list">
+                  <li>Pet raincoat</li>
+                  <li>Reflective trim</li>
+                  <li>Size run</li>
+                  <li>Retail hangtag</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section class="section newsletter" id="contact">
+          <div class="section-inner">
+            <div class="newsletter-bar glass reveal">
+              <div>
+                <h2>Send a product brief</h2>
+                <p>Tell us what you want to source, your market and an estimated order size. We will turn it into a product and packaging discussion.</p>
+              </div>
+              <form class="signup-form" aria-label="Request a quotation">
+                <input type="text" name="company" autocomplete="organization" placeholder="Company name" aria-label="Company name" required />
+                <input type="email" name="email" autocomplete="email" placeholder="Work email" aria-label="Work email" required />
+                <select name="product" aria-label="Product interest" required>
+                  <option value="">Product interest</option>
+                  <option>Pet raincoats</option>
+                  <option>Dog bowls</option>
+                  <option>Dog toys</option>
+                  <option>Mixed product range</option>
+                </select>
+                <input type="text" name="quantity" placeholder="Estimated quantity" aria-label="Estimated quantity" />
+                <textarea class="form-wide" name="brief" placeholder="Market, materials, packaging, logo and timing notes" aria-label="Project brief"></textarea>
+                <button class="button form-wide" type="submit">Request catalogue and quote</button>
+                <div class="form-message" aria-live="polite"></div>
+              </form>
+            </div>
+          </div>
+        </section>
+      </main>
+
+      <footer class="footer">
+        <div class="footer-grid">
+          <div>
+            <div class="footer-brand">
+              <svg class="brand-mark" viewBox="0 0 96 56" aria-hidden="true">
+                <path d="M12 33c9-1 15-6 20-15 3-5 8-8 14-8h12c7 0 12 4 16 11l7 1c3 1 5 3 5 6 0 2-1 4-4 4h-7c-4 8-11 12-22 12H40c-9 0-15 2-22 8l-6-5 8-9-8-5Z" fill="currentColor" />
+                <path d="M38 44 31 55M61 43l8 12M18 31 4 25M77 31l15 10" stroke="currentColor" stroke-width="5" stroke-linecap="round" />
+              </svg>
+              FETCHFIELD.COM
+            </div>
+            <p>Pet raincoats, dog bowls, toys and outdoor dog essentials for export-focused buyers.</p>
+          </div>
+          <div>
+            <h3>Products</h3>
+            <a href="#shop">Pet Raincoats</a>
+            <a href="#shop">Dog Bowls</a>
+            <a href="#shop">Dog Toys</a>
+            <a href="#shop">Outdoor Add-ons</a>
+          </div>
+          <div>
+            <h3>Company</h3>
+            <a href="#capabilities">OEM/ODM</a>
+            <a href="#materials">Quality</a>
+            <a href="#process">Process</a>
+            <a href="#field-kits">Product Mix</a>
+          </div>
+          <div>
+            <h3>Contact</h3>
+            <span>sales@FetchField.com</span>
+            <span>www.FetchField.com</span>
+            <span>Export team for EU and North America</span>
+            <span>RFQ response: catalogue, specs and sample plan</span>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <span>© 2026 FetchField.com. All rights reserved.</span>
+          <span>Privacy Policy | Terms & Conditions | Cookies</span>
+        </div>
+      </footer>
+    </div>
+
+    <script>
+      const root = document.documentElement;
+      root.classList.add("motion-ready");
+      const glassTargets = document.querySelectorAll(".glass, .brand, .nav-links, .nav-actions");
+      const progress = document.querySelector(".scroll-progress");
+
+      window.addEventListener(
+        "pointermove",
+        (event) => {
+          const mx = event.clientX / window.innerWidth;
+          const my = event.clientY / window.innerHeight;
+          root.style.setProperty("--mx", `${mx * 100}%`);
+          root.style.setProperty("--my", `${my * 100}%`);
+          root.style.setProperty("--mx-num", `${(mx - 0.5) * 24}`);
+          root.style.setProperty("--my-num", `${(my - 0.5) * 18}`);
+        },
+        { passive: true },
+      );
+
+      const updateScrollState = () => {
+        const max = Math.max(1, document.documentElement.scrollHeight - window.innerHeight);
+        const percentage = `${Math.min(100, (window.scrollY / max) * 100)}%`;
+        const navScale = window.scrollY > 48 ? 0.94 : 1;
+        root.style.setProperty("--scroll-y", String(window.scrollY));
+        root.style.setProperty("--progress", percentage);
+        root.style.setProperty("--nav-scale", String(navScale));
+        progress.style.width = percentage;
+      };
+
+      updateScrollState();
+      window.addEventListener("scroll", updateScrollState, { passive: true });
+
+      for (const target of glassTargets) {
+        target.addEventListener("pointermove", (event) => {
+          const box = target.getBoundingClientRect();
+          target.style.setProperty("--mx", `${((event.clientX - box.left) / box.width) * 100}%`);
+          target.style.setProperty("--my", `${((event.clientY - box.top) / box.height) * 100}%`);
+        });
+      }
+
+      const observer = new IntersectionObserver(
+        (entries) => {
+          for (const entry of entries) {
+            if (entry.isIntersecting) {
+              entry.target.classList.add("is-visible");
+              observer.unobserve(entry.target);
+            }
+          }
+        },
+        { threshold: 0.16 },
+      );
+
+      document.querySelectorAll(".reveal").forEach((element) => observer.observe(element));
+
+      const animateCount = (element) => {
+        const target = Number(element.dataset.count || 0);
+        const start = performance.now();
+        const duration = 980;
+
+        const tick = (now) => {
+          const progressAmount = Math.min(1, (now - start) / duration);
+          const eased = 1 - Math.pow(1 - progressAmount, 3);
+          element.textContent = Math.round(target * eased);
+          if (progressAmount < 1) {
+            requestAnimationFrame(tick);
+          } else {
+            element.textContent = target;
+          }
+        };
+
+        requestAnimationFrame(tick);
+      };
+
+      const countObserver = new IntersectionObserver(
+        (entries) => {
+          for (const entry of entries) {
+            if (entry.isIntersecting) {
+              animateCount(entry.target);
+              countObserver.unobserve(entry.target);
+            }
+          }
+        },
+        { threshold: 0.55 },
+      );
+
+      document.querySelectorAll("[data-count]").forEach((element) => countObserver.observe(element));
+
+      document.querySelectorAll(".product-card").forEach((card) => {
+        card.addEventListener("pointermove", (event) => {
+          const box = card.getBoundingClientRect();
+          const x = (event.clientX - box.left) / box.width - 0.5;
+          const y = (event.clientY - box.top) / box.height - 0.5;
+          card.style.setProperty("--tilt-x", `${x * 4}deg`);
+          card.style.setProperty("--tilt-y", `${y * -4}deg`);
+        });
+
+        card.addEventListener("pointerleave", () => {
+          card.style.setProperty("--tilt-x", "0deg");
+          card.style.setProperty("--tilt-y", "0deg");
+        });
+      });
+
+      const kitData = {
+        rainwear: {
+          title: "Rainwear Launch",
+          copy: "A focused weather collection for autumn/winter merchandising, built around adjustable pet raincoats and matching outdoor accessories.",
+          items: ["Pet raincoat", "Reflective trim", "Size run", "Retail hangtag"],
+        },
+        hydration: {
+          title: "Hydration Range",
+          copy: "A compact feeding and travel set for online bundles, outdoor shops and repeat everyday use.",
+          items: ["Collapsible bowl", "Stainless bowl", "Silicone mat", "Printed sleeve"],
+        },
+        play: {
+          title: "Toy Capsule",
+          copy: "A flexible toy assortment for gift sets, training kits and seasonal shelves, with material and color options.",
+          items: ["TPR toy", "Rope toy", "Fetch ball", "Brand hangtag"],
+        },
+      };
+
+      const kitTitle = document.querySelector("#kit-title");
+      const kitCopy = document.querySelector("#kit-copy");
+      const kitList = document.querySelector("#kit-list");
+
+      document.querySelectorAll(".kit-tab").forEach((button) => {
+        button.addEventListener("click", () => {
+          const selected = kitData[button.dataset.kit];
+          document.querySelectorAll(".kit-tab").forEach((tab) => {
+            const isActive = tab === button;
+            tab.classList.toggle("is-active", isActive);
+            tab.setAttribute("aria-selected", String(isActive));
+          });
+
+          kitTitle.textContent = selected.title;
+          kitCopy.textContent = selected.copy;
+          kitList.innerHTML = selected.items.map((item) => `<li>${item}</li>`).join("");
+        });
+      });
+
+      const signup = document.querySelector(".signup-form");
+      const message = document.querySelector(".form-message");
+
+      signup.addEventListener("submit", (event) => {
+        event.preventDefault();
+        const data = new FormData(signup);
+        const company = data.get("company") || "Your company";
+        const product = data.get("product") || "your selected product";
+        message.textContent = `${company} RFQ received for ${product}. We will prepare catalogue details, specs and a sample discussion path.`;
+        signup.reset();
+      });
+    </script>
+  </body>
+</html>
